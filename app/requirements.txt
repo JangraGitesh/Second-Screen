@@ -1,0 +1,4 @@
+# Reconstructed Python runtime dependencies for Second Screen (Windows host).
+# Recovered from compiled installer checks (`python -c "import av"` / `pip install av`)
+# and AST inspection of app/src/*.py (Python 3.12+ recommended).
+av

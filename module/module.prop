@@ -1,0 +1,6 @@
+id=cmf_wireless_adb_5555
+name=Wireless ADB (Port 5555)
+version=v1.0.0
+versionCode=1
+author=Gitesh
+description=Keeps ADB over TCP/IP listening on port 5555 after every boot for wireless scrcpy mirroring on Wi-Fi or Hotspot.

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Build / packaging outputs
+build/
+dist/
+staging/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.apk
+*.keystore
+*.idsig
+
+# Runtime artifacts
+worker_status.txt
+
+# OS / IDE
+Thumbs.db
+Desktop.ini
+.vs/
+.vscode/

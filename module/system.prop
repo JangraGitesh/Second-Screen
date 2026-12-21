@@ -1,0 +1,2 @@
+persist.adb.tcp.port=5555
+service.adb.tcp.port=5555
